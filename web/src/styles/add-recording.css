@@ -1,0 +1,65 @@
+/* Adding a recording */
+
+dialog {
+  width: min(560px, calc(100vw - 32px));
+  padding: 26px 30px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+}
+
+dialog::backdrop {
+  background: rgb(10 16 32 / 0.5);
+}
+
+dialog form {
+  display: grid;
+  gap: 16px;
+}
+
+dialog label:not(.check) {
+  display: grid;
+  gap: 4px;
+}
+
+dialog small {
+  color: var(--quiet);
+  line-height: 1.35;
+}
+
+dialog input[type="number"] {
+  width: 110px;
+}
+
+.file {
+  position: relative;
+  padding: 22px;
+  border: 2px dashed var(--quiet);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.file input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.file:hover,
+.file:focus-within {
+  border-color: var(--agent);
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.buttons button:not(.primary) {
+  padding: 8px 16px;
+  border: 0;
+  background: none;
+}

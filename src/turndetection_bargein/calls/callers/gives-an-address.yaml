@@ -1,0 +1,26 @@
+name: Gives an address in parts
+about: >
+  Says an address the way people do: flat, stop, street, stop, postcode. Every part sounds
+  like it could be the end.
+voice: bm_george
+opening: ["Swift Parcel, this is Maya.", "How can I help?"]
+lines:
+  - say: "I need to change the address on a delivery."
+    reply: ["Sure.", "What's the new address?"]
+  - say: "It's flat four B, [900] twenty two Rose Garden Street, [1100] Bristol."
+    delay: 600
+    reply: ["And the postcode?"]
+  - say: "B S, [700] six, [900] five T Q."
+    delay: 700
+    reply:
+      - "Thanks."
+      - "That's flat four B, twenty two Rose Garden Street, Bristol, B S six, five T Q."
+      - "Is that right?"
+  - say: "Yes, that's right."
+    delay: 300
+    reply: ["All done.", "It'll go to the new address from tomorrow."]
+  - say: "Can you leave it, [800] with the neighbour, [600] if I'm out?"
+    reply: ["I've added a note for the driver.", "Is there anything else?"]
+  - say: "No, that's all."
+    delay: 300
+    reply: ["Thanks for calling. Goodbye!"]

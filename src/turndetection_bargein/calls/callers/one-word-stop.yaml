@@ -1,0 +1,27 @@
+name: Stops the agent with one word
+about: >
+  "No." and "Wait." are as short as "mm-hm" and mean the opposite. Length can't tell them
+  apart; only the word can.
+voice: af_sky
+opening: ["Swift Parcel, this is Maya.", "How can I help?"]
+lines:
+  - say: "I want to cancel a pick up."
+    reply:
+      - "I can help with that."
+      - "I see two pick ups booked under your name, and I'm going to cancel the one on Monday, which is a large box going to Leeds."
+  - interrupt: "No!"
+    after: 3600
+    reply: ["Okay, I haven't cancelled anything.", "Which one did you mean?"]
+  - say: "The one on Wednesday."
+    delay: 300
+    reply:
+      - "Got it."
+      - "I'm cancelling the pick up on Wednesday, and you'll get your money back within three working days, to the card that you used."
+  - interrupt: "Wait."
+    after: 2400
+    reply: ["Sure, take your time."]
+  - say: "Can I move it to Thursday instead?"
+    delay: 900
+    reply: ["Yes. It's now on Thursday, and nothing was cancelled."]
+  - say: "Thank you, bye."
+    reply: ["Goodbye!"]

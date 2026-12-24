@@ -1,0 +1,108 @@
+/* Pages */
+
+main {
+  width: 100%;
+  max-width: 1320px;
+  padding: 34px 48px 96px;
+}
+
+main > section,
+main > div > section {
+  margin-top: 34px;
+}
+
+.page-head p {
+  max-width: 68ch;
+  margin-top: 8px;
+}
+
+.lead {
+  max-width: 68ch;
+  margin: 6px 0 12px;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.primary,
+.add {
+  padding: 8px 18px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 600;
+}
+
+.add {
+  padding: 5px 14px;
+  font-size: 16px;
+}
+
+.primary:hover,
+.add:hover {
+  background: var(--agent);
+  color: #fff;
+}
+
+.primary:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.primary.hang-up {
+  background: var(--wrong);
+  color: #fff;
+}
+
+.text-button {
+  padding: 0;
+  border: 0;
+  background: none;
+  text-decoration: underline;
+  text-decoration-color: var(--quiet);
+  text-underline-offset: 3px;
+}
+
+.text-button:hover {
+  text-decoration-color: currentcolor;
+  text-decoration-thickness: 2px;
+}
+
+.problem {
+  max-width: 68ch;
+  margin-top: 12px;
+  padding-left: 14px;
+  border-left: 5px solid var(--wrong);
+}
+
+.own {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+  margin-top: 10px;
+}
+
+.own form {
+  display: flex;
+  gap: 8px;
+}
+
+input:not([type]),
+input[name="name"],
+input[type="number"],
+select {
+  padding: 5px 10px;
+  border: 1.5px solid var(--quiet);
+  border-radius: 7px;
+  background: var(--paper);
+}

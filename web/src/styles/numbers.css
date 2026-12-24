@@ -1,0 +1,49 @@
+/* Numbers */
+
+.numbers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 44px;
+  margin: 8px 0 10px;
+}
+
+.numbers dd {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.numbers dt {
+  color: var(--quiet);
+  font-size: 15.5px;
+  line-height: 1.35;
+}
+
+.numbers > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.numbers .change {
+  display: block;
+  color: var(--ink);
+  font-weight: 560;
+}
+
+.is-bad dd::before,
+.is-wrong strong::before,
+small.is-wrong::before {
+  content: "×";
+  display: inline-grid;
+  place-items: center;
+  width: 1.05em;
+  height: 1.05em;
+  margin-right: 0.3em;
+  border-radius: 50%;
+  background: var(--wrong);
+  color: #fff;
+  font-size: 0.78em;
+  font-weight: 700;
+  line-height: 1;
+  vertical-align: 0.08em;
+}

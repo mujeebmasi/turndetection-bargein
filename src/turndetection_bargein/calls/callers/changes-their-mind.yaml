@@ -1,0 +1,18 @@
+name: Finishes, then adds something
+about: >
+  Says a complete sentence, stops, and then takes it back. It sounded finished because it
+  was, so only waiting longer helps, and that costs every other caller time.
+voice: am_michael
+speed: 0.95
+opening: ["Swift Parcel, this is Maya.", "How can I help?"]
+lines:
+  - say: "I'd like my parcel to come on Friday. [900] Actually, no, make that Saturday."
+    reply: ["Saturday, no problem.", "Is the address still the same?"]
+  - say: "Yes, it is. [1100] Oh, but the bell doesn't work."
+    delay: 400
+    reply: ["Thanks for telling me.", "I'll ask the driver to knock."]
+  - say: "That would be great. [700] Or they could just call me."
+    reply: ["I'll add your phone number as well.", "Anything else?"]
+  - say: "No, that's everything."
+    delay: 400
+    reply: ["Then you're all set for Saturday. Goodbye!"]

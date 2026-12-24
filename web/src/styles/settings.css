@@ -1,0 +1,208 @@
+/* Settings */
+
+.controls {
+  padding: 22px 28px 20px;
+  border-radius: 14px;
+  background: var(--lane);
+}
+
+.controls-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 20px;
+  margin-bottom: 16px;
+}
+
+.sliders {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 26px 52px;
+}
+
+.slider-group {
+  display: grid;
+  align-content: start;
+  gap: 20px;
+}
+
+.slider-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.slider-head label {
+  font-weight: 600;
+}
+
+.slider-head output {
+  font-size: 30px;
+  font-weight: 760;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.slider-track {
+  position: relative;
+  height: 72px;
+  margin-top: 4px;
+}
+
+.slider-inner {
+  position: absolute;
+  inset: 0 7px;
+  pointer-events: none;
+}
+
+.slider-groove,
+.slider-fill {
+  position: absolute;
+  top: 12px;
+  left: 0;
+  height: 24px;
+  border-radius: 4px;
+}
+
+.slider-groove {
+  width: 100%;
+  background: var(--paper);
+}
+
+.slider-fill {
+  background: var(--silence);
+}
+
+.tick {
+  position: absolute;
+  top: 16px;
+  width: 3px;
+  height: 16px;
+  margin-left: -1.5px;
+  border-radius: 2px;
+  background: var(--ink);
+  pointer-events: auto;
+}
+
+.tick.covered {
+  background: #000;
+}
+
+/* Taller than the handle, so that none can hide behind it. */
+.tick.wrong {
+  top: -3px;
+  height: 54px;
+  background: var(--wrong);
+}
+
+.slider input {
+  position: absolute;
+  top: 2px;
+  left: 0;
+  width: 100%;
+  height: 44px;
+  margin: 0;
+  appearance: none;
+  background: none;
+  cursor: ew-resize;
+}
+
+.slider input::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 44px;
+  border: 3px solid var(--lane);
+  border-radius: 7px;
+  background: var(--ink);
+}
+
+.slider input::-moz-range-thumb {
+  width: 8px;
+  height: 38px;
+  border: 3px solid var(--lane);
+  border-radius: 7px;
+  background: var(--ink);
+}
+
+.slider input:focus-visible {
+  outline: none;
+}
+
+.slider input:focus-visible::-webkit-slider-thumb {
+  outline: 3px solid var(--agent);
+}
+
+.slider input:focus-visible::-moz-range-thumb {
+  outline: 3px solid var(--agent);
+}
+
+.slider-scale {
+  top: 52px;
+  color: var(--quiet);
+  font-size: 13.5px;
+  line-height: 1.3;
+}
+
+.slider-scale span {
+  position: absolute;
+  white-space: nowrap;
+  transform: translateX(-50%);
+}
+
+.slider-scale span:first-child {
+  transform: none;
+}
+
+.slider-scale span:last-child {
+  transform: translateX(-100%);
+}
+
+.slider-note {
+  max-width: 62ch;
+  min-height: 2.7em;
+  font-size: 15.5px;
+  line-height: 1.35;
+}
+
+.check {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.check input {
+  flex: none;
+  width: 19px;
+  height: 19px;
+  margin: 3px 0 0;
+  accent-color: var(--agent);
+}
+
+.check small {
+  display: block;
+  color: var(--quiet);
+  line-height: 1.3;
+}
+
+summary {
+  width: fit-content;
+  cursor: pointer;
+  font-weight: 560;
+}
+
+.controls details {
+  margin-top: 14px;
+}
+
+.demo-note {
+  max-width: 78ch;
+  margin-top: 14px;
+  color: var(--quiet);
+  font-size: 15.5px;
+}
+
+.controls details .sliders {
+  margin-top: 16px;
+}

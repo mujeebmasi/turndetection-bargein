@@ -1,0 +1,210 @@
+/* A call, drawn */
+
+.call-strip {
+  display: grid;
+  grid-template-columns: 44px 60px minmax(0, 1fr);
+  align-items: start;
+}
+
+.play,
+.hear {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--ink);
+}
+
+.play {
+  margin-top: 47px;
+}
+
+.play svg,
+.hear svg {
+  width: 20px;
+  fill: var(--paper);
+}
+
+.play:hover,
+.hear:hover {
+  background: var(--agent);
+}
+
+.play:hover svg,
+.hear:hover svg {
+  fill: #fff;
+}
+
+.lane-names {
+  display: grid;
+  grid-template-rows: 42px 42px;
+  gap: 2px;
+  margin-top: 24px;
+  padding: 0 8px 0 4px;
+  align-items: center;
+  justify-items: end;
+  font-size: 15px;
+  color: var(--quiet);
+}
+
+.strip-scroll {
+  padding-bottom: 6px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+}
+
+.strip {
+  position: relative;
+  cursor: pointer;
+}
+
+.strip:focus-visible {
+  outline-offset: -3px;
+}
+
+.strip svg {
+  display: block;
+}
+
+.lane {
+  fill: var(--lane);
+}
+
+.silence {
+  fill: var(--silence);
+}
+
+.own-pause {
+  fill: var(--own-pause);
+}
+
+.caller {
+  fill: var(--ink);
+}
+
+.caller.noise,
+.caller.backchannel {
+  fill: var(--quiet);
+}
+
+.agent {
+  fill: var(--agent);
+}
+
+.agent.cut-in {
+  fill: var(--wrong);
+}
+
+.gap {
+  fill: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.time {
+  fill: var(--quiet);
+  font-size: 13.5px;
+}
+
+.wrong-line {
+  stroke: var(--wrong);
+  stroke-width: 1.5;
+}
+
+.wrong-dot {
+  fill: var(--wrong);
+  stroke: var(--paper);
+  stroke-width: 2;
+}
+
+.wrong-cross {
+  stroke: #fff;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.shade {
+  fill: var(--paper);
+  opacity: 0.72;
+}
+
+.playhead,
+.crosshair {
+  position: absolute;
+  top: 18px;
+  left: 0;
+  width: 2px;
+  height: 98px;
+  margin-left: -1px;
+  background: var(--ink);
+  pointer-events: none;
+}
+
+.crosshair {
+  width: 1px;
+  background: var(--quiet);
+}
+
+.tip {
+  position: absolute;
+  z-index: 5;
+  width: max-content;
+  max-width: 300px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 15px;
+  line-height: 1.35;
+  transform: translate(-50%, calc(-100% + 8px));
+  pointer-events: none;
+}
+
+.tip p {
+  margin-top: 3px;
+}
+
+.key {
+  display: inline-block;
+  width: 14px;
+  height: 12px;
+  border-radius: 2px;
+  vertical-align: -1px;
+}
+
+.caller-key {
+  background: var(--ink);
+}
+
+.tip .caller-key {
+  background: var(--paper);
+}
+
+.agent-key {
+  background: var(--agent);
+}
+
+.silence-key {
+  background: var(--silence);
+}
+
+.own-key {
+  background: var(--own-pause);
+}
+
+.wrong-key {
+  background: var(--wrong);
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  margin-top: 8px;
+  color: var(--quiet);
+  font-size: 15px;
+}

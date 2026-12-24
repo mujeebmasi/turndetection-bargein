@@ -1,0 +1,86 @@
+/* Small screens */
+
+@media (max-width: 860px) {
+  .app {
+    display: block;
+  }
+
+  .side {
+    position: static;
+    height: auto;
+    padding: 20px 20px 12px;
+  }
+
+  .pages {
+    display: flex;
+    gap: 14px;
+    margin: 14px 0 16px;
+  }
+
+  .lists .calls {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 14px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .calls a {
+    white-space: nowrap;
+  }
+
+  .side .get-it {
+    display: none;
+  }
+
+  footer {
+    display: block;
+    padding: 0 20px 40px;
+  }
+
+  th,
+  td {
+    padding-right: 16px;
+  }
+
+  main {
+    padding: 24px 20px 64px;
+  }
+
+  .controls {
+    margin-inline: -8px;
+    padding: 18px 16px;
+  }
+
+  .sliders {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .turn {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .turn-head {
+    display: none;
+  }
+
+  .turn > :nth-child(2)::before {
+    content: "Before";
+  }
+
+  .turn > :nth-child(3)::before {
+    content: "Now";
+  }
+
+  .turn > :nth-child(n + 2)::before {
+    flex: none;
+    width: 52px;
+    color: var(--quiet);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

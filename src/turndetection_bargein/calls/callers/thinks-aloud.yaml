@@ -1,0 +1,19 @@
+name: Thinks aloud
+about: >
+  Decides while talking. The pauses are long and come in the middle of a sentence, so it's
+  how the words sound, not how long the silence is, that says they aren't finished.
+voice: bf_emma
+opening: ["Swift Parcel, this is Maya.", "How can I help?"]
+lines:
+  - say: "Hello, I was, um, [900] wondering if you could, [700] change the day for a delivery."
+    reply: ["I can do that.", "Which day would suit you?"]
+  - say: "Well, I'm away on Thursday, [800] and on Friday I'm at, [1200] my sister's until about four."
+    delay: 800
+    reply: ["In that case, would Friday evening work, or is Saturday better?"]
+  - say: "I think, um, [1500] Saturday would be better."
+    delay: 400
+    reply: ["Saturday it is.", "Would you like it in the morning, or the afternoon?"]
+  - say: "The morning, [1000] but not, [600] not too early."
+    reply: ["I've put you down for Saturday, between ten and one."]
+  - say: "Lovely, that's perfect."
+    reply: ["Glad I could help. Goodbye!"]

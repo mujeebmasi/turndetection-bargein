@@ -1,0 +1,21 @@
+name: Coughs, and a door slams
+about: >
+  A cough and a slamming door while the agent is talking. Neither is an answer, and neither
+  should make the agent lose its place.
+voice: af_sarah
+opening: ["Swift Parcel, this is Maya.", "How can I help?"]
+lines:
+  - say: "Hello. What time do you close today?"
+    reply:
+      - "Our depot is open until eight this evening, and the desk where you pick up parcels closes half an hour before that."
+  - noise: cough
+    after: 1500
+  - noise: door
+    after: 3900
+  - say: "And are you open, [700] on Sunday?"
+    reply:
+      - "We are, but only in the morning, from nine until one, and you'll need to bring something with your name on it."
+  - noise: cough
+    after: 2200
+  - say: "Alright, thanks a lot."
+    reply: ["You're welcome. Goodbye!"]

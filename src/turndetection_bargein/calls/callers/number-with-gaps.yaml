@@ -1,0 +1,21 @@
+name: Reads out a number with gaps
+about: >
+  Finds the parcel number while reading it out, and stops for a second between groups of
+  digits. A fixed timer has to choose between cutting in and being slow with everyone.
+voice: am_michael
+opening: ["Swift Parcel, this is Maya.", "How can I help?"]
+lines:
+  - say: "Hi, um, I'm waiting for a parcel, and it hasn't turned up."
+    reply: ["I'm sorry about that.", "Could you read me the parcel number?"]
+  - say: "Sure, it's, [700] four eight one, [1100] five two, [900] nine zero six."
+    delay: 700
+    reply:
+      - "Thank you."
+      - "That parcel left our depot this morning, and it should reach you tomorrow, between nine and twelve."
+  - say: "Oh, okay. Could you, [800] text me when it's close?"
+    reply: ["Of course.", "What's the best number for that?"]
+  - say: "It's, um, [600] double seven, [1000] two four, [700] one one eight."
+    delay: 600
+    reply: ["Got it.", "You'll get a text an hour before it arrives."]
+  - say: "Great, thank you."
+    reply: ["You're welcome. Goodbye!"]

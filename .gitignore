@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+.env
+/data/
+/models/
+/private/
+node_modules/
+dist/
+/web/demo/
+*.log

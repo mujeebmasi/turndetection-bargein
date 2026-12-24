@@ -1,0 +1,77 @@
+/* Talking */
+
+.talk {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 22px;
+}
+
+.talk .primary {
+  padding: 12px 26px;
+  font-size: 20px;
+}
+
+.talk p {
+  font-size: 19px;
+}
+
+.try,
+.conversation {
+  max-width: 76ch;
+  margin: 24px 0;
+}
+
+.try li {
+  margin: 4px 0;
+  color: var(--quiet);
+}
+
+.conversation li {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  padding: 6px 0;
+}
+
+.conversation .agent b {
+  color: var(--agent);
+}
+
+.conversation .agent,
+.conversation .caller {
+  fill: none;
+}
+
+.conversation small {
+  grid-column: 2;
+  color: var(--quiet);
+}
+
+.command {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 860px;
+  padding: 12px 18px;
+  border-radius: 10px;
+  background: var(--lane);
+}
+
+.ready {
+  display: grid;
+  gap: 4px;
+  margin-top: 14px;
+}
+
+.ready li::before {
+  content: "✓";
+  display: inline-block;
+  width: 1.4em;
+  font-weight: 700;
+}
+
+.ready .no::before {
+  content: "–";
+}

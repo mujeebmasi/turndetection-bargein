@@ -1,0 +1,59 @@
+/* Turn by turn */
+
+.turns {
+  margin-top: 6px;
+}
+
+.turn {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1fr);
+  gap: 8px 30px;
+  padding: 11px 0;
+  border-top: 1px solid var(--line);
+}
+
+.turn-head {
+  padding: 4px 0;
+  border: 0;
+  color: var(--quiet);
+  font-size: 15.5px;
+}
+
+.said mark {
+  margin: 0 5px;
+  padding: 0 5px;
+  border-radius: 3px;
+  background: var(--silence);
+  color: #000;
+  font-size: 14.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.outcome {
+  display: flex;
+  gap: 11px;
+  align-items: flex-start;
+  line-height: 1.35;
+}
+
+.outcome strong {
+  display: block;
+  font-weight: 600;
+}
+
+.outcome span {
+  display: block;
+  color: var(--quiet);
+  font-size: 15.5px;
+}
+
+.hear {
+  flex: none;
+  width: 30px;
+  height: 30px;
+}
+
+.hear svg {
+  width: 17px;
+}

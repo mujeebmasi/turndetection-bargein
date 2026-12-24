@@ -1,0 +1,212 @@
+/* Tuning */
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 16px 40px;
+  margin-top: 22px;
+}
+
+.filters > label:not(.check) {
+  display: grid;
+  gap: 4px;
+}
+
+.filters select {
+  height: 38px;
+}
+
+.accept span {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 38px;
+}
+
+.accept input {
+  width: 200px;
+  accent-color: var(--ink);
+}
+
+.accept output {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.chart {
+  position: relative;
+  max-width: 1000px;
+  margin-top: 10px;
+}
+
+.chart svg {
+  display: block;
+}
+
+.chart text {
+  fill: var(--quiet);
+  font-size: 14px;
+}
+
+.chart text.point-name {
+  fill: var(--ink);
+  font-weight: 600;
+}
+
+/* Names keep a rim of the page's colour, so a line behind one doesn't cross it out. */
+.chart text.point-name,
+.chart text.limit-name {
+  stroke: var(--paper);
+  stroke-width: 8px;
+  stroke-linejoin: round;
+  paint-order: stroke;
+}
+
+.grid {
+  stroke: var(--line);
+}
+
+.limit {
+  stroke: var(--quiet);
+  stroke-width: 1.5;
+  stroke-dasharray: 6 4;
+}
+
+.line {
+  fill: none;
+  stroke-width: 2.25;
+  stroke-linejoin: round;
+}
+
+.line.timer {
+  stroke: var(--ink);
+}
+
+.line.smart {
+  stroke: var(--agent);
+}
+
+.dot {
+  stroke: var(--paper);
+  stroke-width: 2;
+}
+
+.dot.timer {
+  fill: var(--ink);
+}
+
+.dot.smart {
+  fill: var(--agent);
+}
+
+.dot.common {
+  fill: var(--wrong);
+}
+
+.cross {
+  stroke: var(--quiet);
+}
+
+.stroke {
+  display: inline-block;
+  width: 18px;
+  height: 3px;
+  border-radius: 2px;
+  vertical-align: 4px;
+}
+
+.stroke.timer {
+  background: var(--ink);
+}
+
+.tip .stroke.timer {
+  background: var(--paper);
+}
+
+.stroke.smart {
+  background: var(--agent);
+}
+
+.answer {
+  max-width: 40ch;
+  margin: 6px 0 14px;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+table {
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+caption {
+  padding-bottom: 4px;
+  font-weight: 600;
+  text-align: left;
+}
+
+th {
+  color: var(--quiet);
+  font-size: 15px;
+  font-weight: 480;
+}
+
+th,
+td {
+  padding: 4px 30px 4px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+td {
+  white-space: nowrap;
+}
+
+.now td {
+  font-weight: 700;
+}
+
+.tables {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px 60px;
+  margin-top: 12px;
+}
+
+.snippets {
+  max-width: 860px;
+  margin-top: 26px;
+}
+
+.snippet-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+
+.snippet-tabs [role="tab"] {
+  padding: 5px 13px;
+  border: 0;
+  border-radius: 7px 7px 0 0;
+  background: none;
+}
+
+.snippet-tabs [aria-selected="true"] {
+  background: var(--lane);
+  font-weight: 640;
+}
+
+.snippet-tabs .copy {
+  margin-left: auto;
+}
+
+pre {
+  margin: 0 0 8px;
+  padding: 16px 18px;
+  overflow-x: auto;
+  border-radius: 0 10px 10px;
+  background: var(--lane);
+}

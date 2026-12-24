@@ -1,0 +1,19 @@
+name: Answers before the question ends
+about: >
+  Knows what's coming and says "yes" over the last word. If the agent treats that as noise,
+  both sides end up waiting for each other.
+voice: af
+opening: ["Swift Parcel, this is Maya.", "Are you calling about a delivery that's due today?"]
+lines:
+  - say: "Yes, I am."
+    delay: -250
+    reply: ["Can I take your surname, please?"]
+  - say: "It's Harper."
+    delay: -100
+    reply: ["Thanks, I have it here.", "It's on the van, and you're the next stop.", "Will someone be there to sign for it?"]
+  - say: "Yes."
+    delay: -200
+    reply: ["Great, then you're all set.", "Is there anything else I can help you with?"]
+  - say: "No, thank you."
+    delay: -300
+    reply: ["Have a nice day. Goodbye!"]

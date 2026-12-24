@@ -1,0 +1,25 @@
+name: Answers in one word
+about: >
+  Quick, short answers. Nothing to get wrong here except being slow: every extra
+  half-second of waiting is heard six times in one minute.
+voice: am_adam
+opening: ["Swift Parcel, this is Maya.", "Are you calling about a delivery?"]
+lines:
+  - say: "Yes."
+    delay: 250
+    reply: ["Are you the person it's addressed to?"]
+  - say: "I am."
+    delay: 250
+    reply: ["Thanks.", "It's due today.", "Will you be at home?"]
+  - say: "Nope."
+    delay: 300
+    reply: ["Should we try tomorrow instead?"]
+  - say: "Sure."
+    delay: 300
+    reply: ["Morning or afternoon?"]
+  - say: "Afternoon."
+    delay: 350
+    reply: ["You're set for tomorrow afternoon.", "Anything else?"]
+  - say: "Nope, bye."
+    delay: 250
+    reply: ["Goodbye!"]

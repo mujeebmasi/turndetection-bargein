@@ -1,0 +1,21 @@
+name: Cuts in with a correction
+about: >
+  Hears something wrong and says so straight away, in the middle of the agent's sentence.
+  The agent has to stop quickly, and must not think the caller heard the rest.
+voice: bm_lewis
+opening: ["Swift Parcel, this is Maya.", "How can I help?"]
+lines:
+  - say: "I'd like to know where my parcel is. The number is seven seven one, two zero five."
+    reply:
+      - "Let me see."
+      - "That one was delivered yesterday at three o'clock, and it was left with a neighbour at number forty, so you should be able to pick it up from them this evening."
+  - interrupt: "No, no, that's the wrong one. I said two zero five, not two five zero."
+    after: 2600
+    reply:
+      - "Sorry about that."
+      - "Seven seven one, two zero five is on the van now, and the driver should be with you between two and four this afternoon, depending on the traffic."
+  - interrupt: "Hang on, can you ask them to come after five?"
+    after: 4200
+    reply: ["Yes, I can ask for that.", "They'll come after five."]
+  - say: "Perfect, cheers."
+    reply: ["You're welcome. Goodbye!"]

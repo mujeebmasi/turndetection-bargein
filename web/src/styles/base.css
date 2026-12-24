@@ -1,0 +1,98 @@
+/* Black is the caller: recorded, and never changed. Blue is the agent. Yellow is silence.
+   Red is the agent getting it wrong. Nothing else is coloured. */
+:root {
+  color-scheme: light;
+  --paper: #ffffff;
+  --lane: #edf0f5;
+  --line: #d3d9e4;
+  --ink: #000000;
+  --quiet: #59616e;
+  --agent: #2459e0;
+  --silence: #ffd21f;
+  --own-pause: #fbeeb4;
+  --wrong: #d3262b;
+  --shadow: 0 12px 40px rgb(20 30 60 / 0.18);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --paper: #1b2233;
+    --lane: #28324a;
+    --line: #3d4965;
+    --ink: #ffffff;
+    --quiet: #aeb8cc;
+    --agent: #5b8cf5;
+    --own-pause: #665f3d;
+    --wrong: #f0524d;
+    --shadow: 0 12px 40px rgb(0 0 0 / 0.5);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 420 17px/1.5 "Anek Latin Variable", "Segoe UI", system-ui, sans-serif;
+}
+
+h1,
+h2,
+p,
+ul,
+ol,
+dl,
+dd,
+figure {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+h1 {
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+h2 {
+  font-size: 21px;
+  font-weight: 660;
+  line-height: 1.25;
+}
+
+a {
+  color: inherit;
+}
+
+small {
+  font-size: 14.5px;
+}
+
+code,
+pre {
+  font: 14px/1.55 "Cascadia Code", Consolas, "SF Mono", Menlo, monospace;
+}
+
+:focus-visible {
+  outline: 3px solid var(--agent);
+  outline-offset: 2px;
+}
+
+.quiet {
+  color: var(--quiet);
+}
+
+.is-busy {
+  opacity: 0.45;
+  transition: opacity 0.15s 0.2s;
+}

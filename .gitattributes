@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.npz binary
+*.onnx binary
+*.woff2 binary
+
+# Built from web/. Not worth reading in a diff.
+src/turndetection_bargein/dashboard/page/** linguist-generated -diff
+src/turndetection_bargein/calls/callers/heard/** linguist-generated -diff
+uv.lock linguist-generated -diff
+web/package-lock.json linguist-generated -diff

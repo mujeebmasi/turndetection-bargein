@@ -1,0 +1,29 @@
+name: Says "mm-hm" while listening
+about: >
+  Shows they're listening, the way most people do. An agent that stops at every sound never
+  gets to the end of a sentence.
+voice: bf_isabella
+opening: ["Swift Parcel, this is Maya.", "How can I help?"]
+lines:
+  - say: "Can you explain how your refunds work?"
+    reply:
+      - "Of course."
+      - "If a parcel is more than five days late, you can ask for your delivery fee back."
+      - "You don't need the receipt, only the parcel number."
+      - "We send the money to the card you paid with, and it usually takes three working days."
+  - murmur: "Mm-hmm."
+    after: 2400
+  - murmur: "Okay."
+    after: 2600
+  - murmur: "Right."
+    after: 3000
+  - say: "And what if it never arrives at all?"
+    reply:
+      - "Then we'll look for it first, and that can take up to ten days."
+      - "If we can't find it, we refund the fee and the value of what was inside, up to a hundred pounds."
+  - murmur: "Yeah."
+    after: 1800
+  - murmur: "I see."
+    after: 2800
+  - say: "Okay, that's clear. Thank you."
+    reply: ["You're welcome. Goodbye!"]
