@@ -38,7 +38,7 @@ def nobody_elses_calls(tmp_path, monkeypatch):
         (["stress", "--calls", "0"], "0 has to be between 1 and"),
         (["serve", "--port", "99999"], "99999 has to be between 1 and 65535"),
         (["import", "nothing.wav"], "There's no file at nothing.wav"),
-        (["import", "words.wav"], "can't be read as audio"),
+        (["import", "words.wav"], "words.wav"),
         (["import", "empty.wav"], "shorter than a second"),
         (["import", "blip.wav"], "shorter than a second"),
         (["import", "silence.wav"], "no voice on the caller's channel"),

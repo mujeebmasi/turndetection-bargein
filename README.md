@@ -172,7 +172,7 @@ told the truth.
 | Would that notice a bug? | The tests break the engine on purpose, in three ways | Each one is noticed within 30 made-up calls |
 | Is a replay of a live call exact? | The `rehearse` command runs each call again from its log and compares every sample | Identical, with three calls at once too (on the same computer, see below) |
 | Does the demo on the web tell the truth? | 300 random slider positions, compared with the real dashboard | The same numbers, and the same sound, sample for sample |
-| And everything else? | `pytest` | 257 tests |
+| And everything else? | `pytest` | 259 tests |
 
 The stress test earned its place. It found that with a wait of 140 ms, the agent could decide that
 the caller was finished while they were still speaking, because it takes 200 ms of quiet before

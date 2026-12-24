@@ -1,4 +1,5 @@
 import audioop
+import subprocess
 
 import numpy as np
 import pytest
@@ -78,6 +79,24 @@ def test_a_missing_or_broken_file_says_what_is_wrong(tmp_path):
     (tmp_path / "notes.txt").write_text("this is not audio")
     with pytest.raises(AudioError, match="notes.txt"):
         read_audio(tmp_path / "notes.txt")
+
+
+def test_without_ffmpeg_it_says_to_install_it(tmp_path, monkeypatch):
+    def not_installed(*_, **__):
+        raise FileNotFoundError
+
+    monkeypatch.setattr(subprocess, "run", not_installed)
+    (tmp_path / "words.wav").write_text("this isn't sound")
+    with pytest.raises(AudioError, match="Install ffmpeg"):
+        read_audio(tmp_path / "words.wav")
+
+
+def test_what_ffmpeg_cant_read_is_said_too(tmp_path, monkeypatch):
+    failed = subprocess.CompletedProcess([], 1, stdout=b"", stderr=b"Invalid data found")
+    monkeypatch.setattr(subprocess, "run", lambda *_, **__: failed)
+    (tmp_path / "words.wav").write_text("this isn't sound")
+    with pytest.raises(AudioError, match="can't be read as audio: Invalid data found"):
+        read_audio(tmp_path / "words.wav")
 
 
 def test_loudness():
